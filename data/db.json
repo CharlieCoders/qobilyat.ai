@@ -1,0 +1,45 @@
+{
+  "users": {
+    "admin": {
+      "name": "Administrator",
+      "email": "admin",
+      "role": "admin",
+      "password": "$2a$10$NNDj2l.60DL6LjiqFdqsSOXM/D8JXEaeiwAnkkAx7Y8jJmiD7Vrym",
+      "createdAt": 1786945654021
+    },
+    "imron@gmail.com": {
+      "name": "imron imronov",
+      "email": "imron@gmail.com",
+      "maktab": "17-son umumta'lim maktabi, Pop tumani",
+      "sinf": "3-sinf",
+      "password": "$2a$10$M0iCJa0I/OBHJ/kCJvfkjOyjitJHm.cn1zyrxOtn8yyBnvM8UdTpC",
+      "role": "student",
+      "photo": "/uploads/avatars/1786945762876_470627449.jpg",
+      "results": {
+        "scores": {
+          "it": 0,
+          "eng": 30,
+          "med": 0,
+          "biz": 15,
+          "edu": 15,
+          "art": 0
+        },
+        "topCategory": "eng",
+        "topPercent": 30,
+        "date": 1786945745421
+      },
+      "portfolio": [
+        {
+          "id": "pf1786945773385",
+          "type": "yutuq",
+          "date": 1786924800000,
+          "title": "fvervdfv",
+          "description": "fvdfvdfvfdvdfv",
+          "image": "/uploads/portfolio/1786945773384_440601005.jpg"
+        }
+      ],
+      "createdAt": 1786945732086
+    }
+  },
+  "anns": []
+}
